@@ -1,0 +1,13 @@
+# Gradle
+.gradle/
+build/
+
+# Python/Keras models
+.keras/
+
+# Eclipse / IDE files
+.p2/
+.vscode/
+
+# Node modules (React project)
+node_modules/
